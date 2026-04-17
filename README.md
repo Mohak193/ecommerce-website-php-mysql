@@ -1,2 +1,20 @@
-# ecommerce-website-php-mysql
-Dynamic E-commerce website developed using PHP, MySQL, HTML, CSS, and XAMPP with user authentication, product management, cart system, checkout, orders, wishlist, returns, and admin panel.
+# E-commerce Website
+
+A dynamic e-commerce web application developed using PHP, MySQL, HTML, CSS, and XAMPP.
+
+## Features
+- User Registration & Login
+- Product Listing
+- Product Details
+- Add to Cart
+- Wishlist
+- Checkout
+- Orders & Receipts
+- Return Requests
+- Admin Panel
+
+## Technologies Used
+PHP, MySQL, HTML, CSS, XAMPP
+
+## Author
+Mohak Dhawan
